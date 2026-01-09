@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>My To-Do App | Profile</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<div class="text-center mt-4 mb-3">
+    <h2 class="fw-bold">📝 To-Do App</h2>
+    <p class="text-muted">User Profile</p>
+</div>
+
+<div class="todo-container">
+
+    <h4 class="mb-3">👤 Profile</h4>
+
+    <p><strong>Username:</strong> <span th:text="${user.username}"></span></p>
+<!--    <p><strong>Role:</strong> <span th:text="${user.role}"></span></p>-->
+
+    <a href="/" class="btn btn-outline-secondary mt-3">⬅ Back to Todo</a>
+    <a href="/change-password" class="btn btn-outline-primary mt-3 ms-2">
+        🔐 Change Password
+    </a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,208 @@
+/* =====================
+   GLOBAL
+===================== */
+* {
+    font-family: 'Urbanist', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* =====================
+   MAIN CARD
+===================== */
+.todo-container {
+    max-width: 500px;
+    margin: auto;
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 22px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.18);
+}
+
+/* =====================
+   APP TITLE
+===================== */
+.app-title {
+    font-size: 2.3rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, #ff4d00, #ff944d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.15);
+    margin-bottom: 6px;
+}
+
+/* =====================
+   INPUT FIELD
+===================== */
+.todo-input {
+    border-radius: 30px 0 0 30px;
+    border: 1px solid #ddd;
+    background-color: #f9fafb;
+    padding: 14px 22px;
+    font-size: 1rem;
+}
+
+.todo-input:focus {
+    border-color: #ff6a00;
+    outline: none;
+    box-shadow: none;
+}
+
+/* =====================
+   ADD / UPDATE BUTTON
+===================== */
+.btn-add {
+    border-radius: 0 30px 30px 0;
+    background: linear-gradient(135deg, #ff6a00, #ff944d);
+    color: white;
+    border: none;
+    padding: 0 26px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.btn-add:hover {
+    background: linear-gradient(135deg, #e85c00, #ff6a00);
+    transform: translateY(-2px);
+}
+
+/* =====================
+   PROFILE DROPDOWN
+===================== */
+.dropdown-toggle {
+    border-radius: 35px;
+    padding: 8px 18px;
+    font-size: 0.95rem;
+    background-color: #fff;
+}
+
+.dropdown-menu {
+    border-radius: 18px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.2);
+    border: none;
+}
+
+/* =====================
+   BIG LOGOUT BUTTON
+===================== */
+.btn-logout {
+    background: linear-gradient(135deg, #ff3b3b, #ff6a6a);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 16px;
+    font-size: 1rem;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.btn-logout:hover {
+    background: linear-gradient(135deg, #e62e2e, #ff3b3b);
+    transform: scale(1.03);
+}
+
+/* =====================
+   TODO LIST
+===================== */
+.todo-list {
+    max-height: 340px;
+    overflow-y: auto;
+    padding-right: 8px;
+}
+
+.todo-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.todo-list::-webkit-scrollbar-thumb {
+    background-color: #ff6a00;
+    border-radius: 10px;
+}
+
+/* =====================
+   TODO ITEM
+===================== */
+.todo-item {
+    padding: 12px 8px;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.25s ease;
+}
+
+.todo-item:hover {
+    background-color: #fff5ef;
+}
+
+/* =====================
+   TODO TEXT
+===================== */
+.todo-item span {
+    font-size: 1rem;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+/* =====================
+   CHECKBOX
+===================== */
+.todo-item input[type="checkbox"] {
+    accent-color: #ff6a00;
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+/* =====================
+   ACTION BUTTONS
+===================== */
+.btn-outline-primary,
+.btn-outline-danger {
+    border-radius: 20px;
+    font-size: 0.8rem;
+    padding: 6px 14px;
+}
+
+/* =====================
+   AUTH PAGES
+===================== */
+.todo-container.text-center input {
+    border-radius: 30px;
+    padding: 14px 20px;
+    font-size: 1rem;
+}
+
+.todo-container.text-center button {
+    border-radius: 30px;
+    font-weight: 700;
+}
+
+/* =====================
+   LINKS
+===================== */
+a {
+    text-decoration: none;
+    color: #ff6a00;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+/* =====================
+   AUTH FORM SPACING
+===================== */
+.todo-container.text-center form input {
+    margin-bottom: 10px; /* space between inputs */
+}
+
+.todo-container.text-center form button {
+    margin-top: 4px; /* space before login/register button */
+}
